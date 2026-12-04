@@ -36,9 +36,9 @@ window.PORTFOLIO_DATA = {
       label: "github.com/AnkitLuphraX",
     },
     linkedin: {
-      username: "ankitbaghel", // Update url/label with your exact LinkedIn /in/ handle
-      url: "https://www.linkedin.com",
-      label: "linkedin.com/in/",
+      username: "ankit-baghel-7a22111b5",
+      url: "https://www.linkedin.com/in/ankit-baghel-7a22111b5",
+      label: "linkedin.com/in/ankit-baghel-7a22111b5",
       isPlaceholder: false,
     },
     // Direct web form submission via Cloudflare Worker + Resend (Notification + Auto-Reply):
