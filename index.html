@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="emerald">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ankit (AnkitLuphraX) — Full-Stack Architect &amp; ML Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ankit (AnkitLuphraX) — Full-Stack Architect &amp; ML Engineer. Shipped AI/ML, Discord, and interactive web systems, upcoming builds, and direct contact."
+    />
+    <meta name="theme-color" content="#08080a" />
+    <link rel="canonical" href="https://ankitbaghel.tech/" />
+
+    <!-- OpenGraph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ankitbaghel.tech/" />
+    <meta
+      property="og:title"
+      content="Ankit (AnkitLuphraX) — Full-Stack Architect &amp; ML Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Classic dark technical box-grid portfolio featuring shipped GitHub projects, upcoming systems, live GitHub telemetry, and direct contact."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Ankit (AnkitLuphraX) — Full-Stack Architect &amp; ML Engineer"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <!-- Top Sticky Bar -->
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="#top" class="brand" aria-label="Home">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span id="brand-handle">ANKIT.SYS</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#stack" class="nav__link" data-section="stack">01.Stack</a>
+          <a href="#projects" class="nav__link" data-section="projects"
+            >02.Projects</a
+          >
+          <a href="#upcoming" class="nav__link" data-section="upcoming"
+            >03.Upcoming</a
+          >
+          <a href="#experience" class="nav__link" data-section="experience"
+            >04.Experience</a
+          >
+          <a href="#contact" class="nav__link" data-section="contact"
+            >05.Contact</a
+          >
+        </nav>
+
+        <div class="topbar__actions">
+          <div
+            class="accent-switcher"
+            role="group"
+            aria-label="Accent color preset"
+          >
+            <button
+              type="button"
+              class="accent-dot accent-dot--emerald is-active"
+              data-accent-btn="emerald"
+              title="Emerald Matrix"
+              aria-label="Emerald accent"
+            ></button>
+            <button
+              type="button"
+              class="accent-dot accent-dot--cyan"
+              data-accent-btn="cyan"
+              title="Cyan Blueprint"
+              aria-label="Cyan accent"
+            ></button>
+            <button
+              type="button"
+              class="accent-dot accent-dot--amber"
+              data-accent-btn="amber"
+              title="Amber Terminal"
+              aria-label="Amber accent"
+            ></button>
+            <button
+              type="button"
+              class="accent-dot accent-dot--mono"
+              data-accent-btn="mono"
+              title="Pure Monochrome"
+              aria-label="Monochrome accent"
+            ></button>
+          </div>
+
+          <div class="clock-pill" aria-label="Local system time">
+            <span>IST</span>
+            <span id="live-clock">--:--:--</span>
+          </div>
+
+          <button
+            type="button"
+            class="cmd-trigger"
+            id="open-cmd-btn"
+            aria-label="Open command palette"
+          >
+            <span>Command</span>
+            <kbd class="kbd">Ctrl+K</kbd>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="container main">
+      <!-- Hero Bento Grid + Interactive System Deck -->
+      <section aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <article class="tech-box tech-box--interactive hero-main">
+            <div>
+              <div class="hero-breadcrumb">
+                <span>~/portfolio/system</span>
+                <span class="hero-breadcrumb__status" id="hero-status">
+                  ● OPEN TO COLLABORATIONS
+                </span>
+              </div>
+              <h1 class="hero-title" id="hero-title">
+                Engineering clean, resilient software systems.
+              </h1>
+              <p class="hero-role" id="hero-role">
+                // Software &amp; Systems Developer
+              </p>
+              <p class="hero-bio" id="hero-bio"></p>
+            </div>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn--primary">Explore Projects ↓</a>
+              <button type="button" class="btn" id="hero-copy-email">
+                Copy Email
+              </button>
+              <a
+                id="hero-github-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--ghost"
+              >
+                GitHub ↗
+              </a>
+              <button
+                type="button"
+                class="btn btn--ghost"
+                id="hero-resume-btn"
+              >
+                Resume / PDF ↗
+              </button>
+            </div>
+          </article>
+
+          <aside
+            class="tech-box tech-box--interactive hero-specs"
+            aria-label="Profile specification"
+          >
+            <div>
+              <div class="box-header">
+                <span class="box-header__label">SYS.SPEC // PROFILE</span>
+                <span class="mono" style="font-size: 11px; color: var(--accent)"
+                  >ONLINE</span
+                >
+              </div>
+              <ul class="spec-list" id="spec-list" style="margin-top: 14px"></ul>
+            </div>
+
+            <div>
+              <span
+                class="box-header__label"
+                style="display: block; margin-bottom: 8px"
+                >DIRECT CHANNELS</span
+              >
+              <div class="quick-links" id="quick-links"></div>
+            </div>
+          </aside>
+        </div>
+
+        <!-- System Deck: Interactive Terminal + Live GitHub Telemetry -->
+        <div class="sys-deck-grid">
+          <section
+            class="tech-box tech-box--interactive terminal-box"
+            aria-label="Interactive portfolio terminal"
+          >
+            <div class="box-header">
+              <span class="box-header__label">SYS.TERMINAL // INTERACTIVE</span>
+              <span class="mono" style="font-size: 11px; color: var(--text-muted)"
+                >TYPE "help"</span
+              >
+            </div>
+            <div
+              class="terminal-output"
+              id="terminal-output"
+              aria-live="polite"
+            ></div>
+            <div class="terminal-input-row">
+              <span class="terminal-prompt">ankit@sys:~$</span>
+              <input
+                type="text"
+                id="terminal-input"
+                class="terminal-input"
+                placeholder="help | whoami | ls projects | ls upcoming | clear"
+                autocomplete="off"
+                aria-label="Terminal command input"
+              />
+            </div>
+            <div class="terminal-chips" id="terminal-chips"></div>
+          </section>
+
+          <section
+            class="tech-box tech-box--interactive github-box"
+            aria-label="Live GitHub telemetry"
+          >
+            <div class="box-header">
+              <span class="box-header__label">GITHUB.SYNC // LIVE FEED</span>
+              <span
+                class="mono"
+                id="gh-sync-status"
+                style="font-size: 11px; color: var(--accent)"
+                >SYNCING...</span
+              >
+            </div>
+            <div class="gh-stats-row" id="gh-stats-row"></div>
+            <div class="gh-repo-list" id="gh-repo-list"></div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Tech Stack Section -->
+      <section id="stack" aria-labelledby="stack-heading">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">01 // CAPABILITIES</span>
+            <h2 class="section-title" id="stack-heading">
+              Core Stack &amp; Architecture
+            </h2>
+          </div>
+          <p class="section-sub">Modular tools &amp; technologies in daily rotation</p>
+        </div>
+        <div class="stack-grid" id="stack-grid"></div>
+      </section>
+
+      <!-- Shipped Projects Section -->
+      <section id="projects" aria-labelledby="projects-heading">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">02 // SHIPPED SYSTEMS</span>
+            <h2 class="section-title" id="projects-heading">Featured Projects</h2>
+          </div>
+          <div class="projects-controls">
+            <div class="search-input-wrap">
+              <input
+                type="search"
+                id="project-search"
+                class="search-input"
+                placeholder="Search title, stack, ID..."
+                aria-label="Search projects"
+              />
+            </div>
+            <div
+              class="filter-bar"
+              id="project-filters"
+              role="group"
+              aria-label="Filter projects by category"
+            ></div>
+          </div>
+        </div>
+        <div class="projects-grid" id="projects-grid"></div>
+      </section>
+
+      <!-- Upcoming Projects Pipeline -->
+      <section id="upcoming" aria-labelledby="upcoming-heading">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">03 // IN THE PIPELINE</span>
+            <h2 class="section-title" id="upcoming-heading">Upcoming Projects</h2>
+          </div>
+          <p class="section-sub">
+            Active builds, prototypes, and upcoming open-source releases
+          </p>
+        </div>
+        <div class="upcoming-grid" id="upcoming-grid"></div>
+      </section>
+
+      <!-- Experience & Milestones Section -->
+      <section id="experience" aria-labelledby="experience-heading">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">04 // TRACK RECORD</span>
+            <h2 class="section-title" id="experience-heading">
+              Experience &amp; Milestones
+            </h2>
+          </div>
+          <p class="section-sub">
+            Engineering timeline, credentials, and key milestones
+          </p>
+        </div>
+        <div class="exp-grid" id="experience-grid"></div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" aria-labelledby="contact-heading">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">05 // ESTABLISH CONNECTION</span>
+            <h2 class="section-title" id="contact-heading">
+              Contact &amp; Links
+            </h2>
+          </div>
+          <p class="section-sub">
+            Direct email, GitHub, and LinkedIn endpoints
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-channels" id="contact-channels"></div>
+
+          <form class="tech-box contact-form-box" id="contact-form" novalidate>
+            <div class="box-header">
+              <span class="box-header__label">DIRECT MESSAGE DISPATCH</span>
+              <span
+                class="mono"
+                id="form-mode-badge"
+                style="font-size: 11px; color: var(--text-muted)"
+                >MAILTO // FALLBACK</span
+              >
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="sender-name">Your Name</label>
+                <input
+                  id="sender-name"
+                  name="name"
+                  type="text"
+                  class="input"
+                  placeholder="Jane Doe"
+                  required
+                />
+              </div>
+              <div class="field">
+                <label for="sender-email">Your Email</label>
+                <input
+                  id="sender-email"
+                  name="email"
+                  type="email"
+                  class="input"
+                  placeholder="jane@example.com"
+                  required
+                />
+              </div>
+              <input
+                id="sender-website"
+                name="website"
+                type="text"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+                style="position:absolute;left:-9999px;opacity:0;height:0;width:0;pointer-events:none"
+              />
+              <div class="field field--full">
+                <label for="sender-subject">Topic / Subject</label>
+                <input
+                  id="sender-subject"
+                  name="subject"
+                  type="text"
+                  class="input"
+                  placeholder="Project Collaboration"
+                  required
+                />
+              </div>
+              <div class="field field--full">
+                <label for="sender-message">Message</label>
+                <textarea
+                  id="sender-message"
+                  name="message"
+                  class="textarea"
+                  placeholder="Tell me about what we're building..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+            <div class="form-footer">
+              <span class="form-mode-hint" id="form-mode-hint">
+                Add a Web3Forms key in data/portfolio.js for instant on-page send.
+              </span>
+              <button
+                type="submit"
+                id="form-submit-btn"
+                class="btn btn--primary"
+              >
+                Send Message ↗
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span id="footer-copy">© 2026 AnkitLuphraX — Classic Dark Box System</span>
+        <span>Press <kbd class="kbd">Ctrl+K</kbd> for Command Palette</span>
+      </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div
+      class="overlay"
+      id="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-box">
+        <div class="modal-top">
+          <div>
+            <span
+              class="mono"
+              id="modal-meta"
+              style="font-size: 11px; color: var(--accent)"
+            ></span>
+            <h3 id="modal-title" style="margin: 6px 0 0; font-size: 20px"></h3>
+          </div>
+          <button
+            type="button"
+            class="btn btn--ghost"
+            id="close-modal-btn"
+            aria-label="Close project details"
+          >
+            ESC
+          </button>
+        </div>
+        <p id="modal-desc" style="margin: 0; color: var(--text-secondary)"></p>
+        <ul class="modal-highlights" id="modal-highlights"></ul>
+        <div class="tag-list" id="modal-tags" style="margin-bottom: 18px"></div>
+        <div class="link-group" id="modal-links"></div>
+      </div>
+    </div>
+
+    <!-- Command Palette Overlay -->
+    <div
+      class="overlay"
+      id="cmd-palette"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Command palette"
+    >
+      <div class="cmd-box">
+        <div class="cmd-input-wrap">
+          <span class="mono" style="color: var(--accent)">&gt;_</span>
+          <input
+            type="text"
+            id="cmd-input"
+            class="cmd-input"
+            placeholder="Type a command or jump to section / project..."
+            autocomplete="off"
+          />
+          <kbd class="kbd">ESC</kbd>
+        </div>
+        <ul class="cmd-list" id="cmd-list"></ul>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script defer src="data/portfolio.js"></script>
+    <script defer src="scripts/app.js"></script>
+  </body>
+</html>
